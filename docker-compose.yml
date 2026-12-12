@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: my_wealth_ai_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: mywealth
+      POSTGRES_PASSWORD: change_this_secure_password
+      POSTGRES_DB: my_wealth_ai
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:

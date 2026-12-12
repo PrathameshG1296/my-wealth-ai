@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="24" fill="#040812"/>
+  <rect x="6" y="6" width="116" height="116" rx="20" fill="none" stroke="#00ff9d" stroke-width="3"/>
+  <path d="M26 84 L50 60 L68 74 L100 36" fill="none" stroke="#00ff9d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="100" cy="36" r="6" fill="#00e5ff"/>
+  <text x="64" y="108" text-anchor="middle" fill="#00e5ff" font-family="monospace" font-size="14" font-weight="bold">WEALTH AI</text>
+</svg>

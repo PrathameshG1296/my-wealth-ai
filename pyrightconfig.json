@@ -1,0 +1,20 @@
+{
+  "include": [
+    "backend/app",
+    "backend/tests"
+  ],
+  "exclude": [
+    "**/node_modules",
+    "**/.next",
+    "**/.venv",
+    "**/__pycache__"
+  ],
+  "venvPath": "backend",
+  "venv": ".venv",
+  "extraPaths": [
+    "backend"
+  ],
+  "pythonVersion": "3.14",
+  "reportMissingImports": "warning",
+  "typeCheckingMode": "basic"
+}

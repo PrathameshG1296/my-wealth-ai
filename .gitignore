@@ -1,0 +1,31 @@
+# Node / Next.js
+node_modules/
+.next/
+out/
+frontend/public/sw.js.map
+*.tsbuildinfo
+next-env.d.ts
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+*.db
+*.sqlite3
+.pytest_cache/
+
+# Secrets & Environment
+.env
+.env.local
+backend/.env
+frontend/.env.local
+.local_runtime_keys
+backend/.local_runtime_keys
+*.db-wal
+*.db-shm
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db

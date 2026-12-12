@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+:root {
+  --bg-void: #040812;
+  --bg-navy: #070d1b;
+  --bg-panel: rgba(8, 17, 36, 0.8);
+  --neon-green: #00ff9d;
+  --electric-cyan: #00e5ff;
+  --warn-amber: #ffb020;
+  --danger-red: #ff4d6d;
+  --font-inter: "Inter", "Nirmala UI", "Noto Sans Devanagari", "Mangal", system-ui;
+  --font-devanagari: "Noto Sans Devanagari", "Nirmala UI", "Kohinoor Devanagari", "Mangal", sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", "Consolas", ui-monospace, monospace;
+  --font-orbitron: "Orbitron", "Cascadia Code", "Consolas", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--bg-void);
+  color: #e6f1ff;
+  font-family: var(--font-inter), var(--font-devanagari), system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.cyber-grid-bg {
+  background-color: var(--bg-void);
+  background-image:
+    radial-gradient(circle at 15% 15%, rgba(0, 255, 157, 0.08), transparent 36%),
+    radial-gradient(circle at 85% 10%, rgba(0, 229, 255, 0.07), transparent 32%),
+    linear-gradient(to right, rgba(0, 255, 157, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 229, 255, 0.035) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 38px 38px, 38px 38px;
+}
+
+.glass-panel {
+  background: var(--bg-panel);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(0, 255, 157, 0.18);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.glass-panel-cyan {
+  background: rgba(6, 16, 34, 0.82);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(0, 229, 255, 0.22);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45);
+}
+
+.font-cyber {
+  font-family: var(--font-orbitron), var(--font-mono), monospace;
+  letter-spacing: 0.04em;
+}
+
+.font-term {
+  font-family: var(--font-mono), monospace;
+}
+
+.scan-bar {
+  position: relative;
+  overflow: hidden;
+}
+
+.scan-bar::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -40%;
+  width: 40%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(0, 255, 157, 0.12), transparent);
+  animation: cyber-sweep 5s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes cyber-sweep {
+  0% {
+    left: -40%;
+  }
+  100% {
+    left: 110%;
+  }
+}
+
+.neon-glow {
+  box-shadow: 0 0 16px rgba(0, 255, 157, 0.22);
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #040812;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 255, 157, 0.25);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 255, 157, 0.5);
+}
